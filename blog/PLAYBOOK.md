@@ -45,24 +45,21 @@ Goal: a genuinely useful answer to a question a buyer types into Google, that li
    - a short section on when an AI agent is NOT the right choice;
    - concrete examples (a call, a number, a scene) instead of "saves time" or "improves efficiency";
    - headings that say what the section contains, and one soft next step at the end only.
-5b. **Quality gate (required, see `blog/RUBRIC.md`).** Publish only if the score is 90 or higher out of 100.
+5b. **Quality gate (Adel's rule since 2026-11-30: every run ends with a published post; see `blog/RUBRIC.md`).** Target 90+, floor 88.
    - Run `python3 blog/score.py blog/posts/<your file>.md` (automatic half, 50 points). Fix every line marked FIX that you can.
    - Then launch ONE fresh reviewer with the Agent tool. Give it: the full text of `blog/RUBRIC.md`, the full post, and the
-     list of Adel's real facts from step 3. Ask it to score the post strictly using the review table and return the
-     required output format. You never score your own post; the reviewer's number is the one that counts.
-   - Total = automatic + review. If it is below 90, or any review category is 0, apply the reviewer's TOP 3 FIXES and
-     the automatic FIX lines, then re-run score.py and a NEW reviewer. Up to 3 rounds.
-   - **Keep the best version.** Save a copy after each round. If a round scores LOWER than the best so far, go back to the
-     best copy and apply only the fixes you have not tried yet. The draft you finish with is always the highest-scoring one.
-   - After 3 rounds still below 90:
-     - best total 85-89: move the best copy to `blog/drafts/<slug>.md` with its scores and the last TOP 3 FIXES in an HTML
-       comment at the top, and mark the topic `[draft] score NN` in topics.md. Drafts are never built or published.
-     - best total below 85: delete the draft and mark the topic `[skip] score NN` in topics.md.
-     Then take the next `[ ]` topic and start again from step 2. Try at most 3 topics per run, and stop when the time or tool
-     budget runs out. If none passes, commit only topics.md and blog/drafts/ and report the scores. Nothing below 90 is ever published.
-   - **Start each run with a near-miss.** Before taking a new topic, if `blog/drafts/` has a file, take the highest-scoring
-     one first: apply its saved fixes, move it back to `blog/posts/` with today's date, and run the gate again (up to 2 rounds).
-     If it passes, publish it and mark the topic `[x]`. If not, put it back in drafts with the new scores, then go on to a new topic.
+     list of Adel's real facts from step 3. Ask it to score strictly with the review table and return the required output
+     format. You never score your own post; the reviewer's number counts. WAIT for the reviewer before ending your turn.
+   - Total = automatic + review. Below 90: apply the TOP 3 FIXES and the FIX lines, then score again with a NEW reviewer. Up to 5 rounds.
+   - **Keep the best version.** Save a copy after each round. If a round scores lower, go back to the best copy and try only new fixes.
+   - 90+: publish. Best 88 or 89 after 5 rounds: publish that best version today, and add `- <slug> | score NN | <TOP 3 FIXES>` to
+     `blog/IMPROVE.md`. Best below 88: mark the topic `[skip] score NN`, take the next `[ ]` topic and start again from step 2. Keep
+     going through topics until one publishes or the budget runs out. No review category may be 0.
+   - Facts are never traded for a score. An unsupported or unsourced claim, or an invented example about Adel, is removed before publishing, whatever the total.
+   - **Improve first.** Start each run with the top line of `blog/IMPROVE.md` (and any file left in `blog/drafts/`): apply its saved fixes to the
+     post in place, same slug and date, up to 3 rounds. At 90+, commit it and remove the line. If it isn't there yet, keep the best version and the
+     line. Then always write today's new post too.
+   - If truly nothing reaches 88, say so plainly in the summary with the scores. Never claim a post went out that didn't.
    - **Pick topics you can win.** Skip legal or regulatory topics (TCPA, HIPAA, recording-consent law) unless an official
      source (FCC, FTC, a state statute) covers the exact question; mark them `[skip] needs legal source`. Prefer topics where
      Adel's facts list gives first-hand material, because the reviewer scores "Original value" on that.

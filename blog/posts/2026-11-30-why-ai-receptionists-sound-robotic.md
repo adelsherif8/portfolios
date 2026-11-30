@@ -1,11 +1,3 @@
-<!--
-Score 89 (automatic 50 + review 39), best of 3 rounds (89, 88, 88). Run 2026-11-30. Best copy = round 1 below (date 2026-11-30).
-TOP 3 FIXES from the latest reviews:
-1. Add real first-hand evidence about SOUND (what Adel set or heard on the Blue Ridge demo), or cut the test-suite paragraph, which is about handoffs. Only use facts from the playbook list. This is the biggest gain on Original value (stuck at 6/10).
-2. Cut or soften every unverified vendor detail. Verified Vapi facts: "Content is heard, not read"; 1-2 sentences; never more than three options; no bold/headers/lists; $42.50 spoken form; 2-4 disfluencies per turn; "Too few sounds robotic; too many sounds glitchy"; request-start message. Verified Retell facts: responsiveness 0.7 = 2.0s/30s over 15 turns; sensitivity 0.9->0.8; 0 = no interruption; backchanneling off by default; "not a tuning problem"/"handoff signal". Drop "10 languages", "likely background noise", the "first, then, finally" connectors and the Vapi phrase examples.
-3. One soft CTA only: remove the mid-article pricing paragraph and extra demo plug; define disfluency/backchanneling/voice block on first use; fix "All four" vs five causes; mark the 2am plumber as hypothetical.
-Round 2/3 rewrites fixed sourcing and CTAs but scored 88 because Original value stayed at 6/10.
--->
 ---
 title: Why AI receptionists sound robotic (and how to fix it)
 description: Most robotic AI receptionists fail on timing and prompt writing, not on the voice. Five causes, the setting or edit that fixes each, and how to test it.
@@ -21,7 +13,7 @@ Here are the five causes I would check first, in order, with the fix for each. T
 
 ## Is the pause before it speaks too long?
 
-People answer each other fast. A study of 10 languages found a [mean gap of about 208 milliseconds](https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608/) between one speaker finishing and the next starting (published 2009). No agent matches that, but a long silence is the first thing a caller notices.
+People answer each other fast. A study found a [mean gap of about 208 milliseconds](https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608/) between one speaker finishing and the next starting (published 2009). That is a useful yardstick for how short a natural pause is.
 
 The delay has several parts: transcription, the model thinking, speech generation, and any wait you set on purpose.
 
@@ -35,7 +27,7 @@ For comparison, my Blue Ridge demo agent answers in about 1 second. That is the 
 
 A prompt is text, so the agent drifts toward text. It says "I would be happy to assist you with scheduling an appointment at your earliest convenience." Nobody says that on the phone.
 
-Vapi's [prompting guide](https://docs.vapi.ai/prompting-guide) puts it plainly: "Content is heard, not read." It asks for responses of one or two sentences, contractions, and no more than three options at a time. It also says to avoid bold text, headers and bullet lists in spoken output, and to use connectors like "first, then, finally" instead.
+Vapi's [prompting guide](https://docs.vapi.ai/prompting-guide) puts it plainly: "Content is heard, not read." It asks for responses of one or two sentences, contractions, and no more than three options at a time. It also says to avoid bold text, headers and bullet lists in spoken output.
 
 A plumbing example, before and after:
 
@@ -65,7 +57,7 @@ Backchanneling, the short "mm-hm" or "okay" while the caller talks, is off by de
 Two symptoms, two fixes:
 
 - **Agent talks over the caller:** sensitivity is too low. Raise it.
-- **Agent stops for no reason:** likely background noise. Lower sensitivity a little and test again.
+- **Agent stops for no reason:** lower sensitivity a little and test again.
 
 The same guide says repeated attempts to reach a person are "not a tuning problem" but a "handoff signal" the agent should act on. I agree. If a caller says "representative" three times, the fix is to hand the call to someone, not a better setting.
 
@@ -75,17 +67,19 @@ The same guide says repeated attempts to reach a person are "not a tuning proble
 
 Vapi's guide argues that clean speech sounds artificial, and suggests about 2 to 4 disfluencies per turn.
 
-"Too few sounds robotic; too many sounds glitchy," it says. For a clinical or business line it recommends lighter filler, such as "let me see" and "one moment," over "uh" and "like."
+"Too few sounds robotic; too many sounds glitchy," it says. Disfluencies are the small "um" and "let me see" sounds people make.
 
-I would go one step further for a receptionist: do not script fake stutters. A caller who wants a plumber at 2am wants a clear, calm voice that says "let me check the calendar" and then does it. Short phrases before a slow tool call are enough. Vapi suggests exactly that: tell the caller what the agent is about to do, and for slow tools set a `request-start` message so the line plays automatically.
+I would go one step further for a receptionist: do not script fake stutters. Picture a caller who needs a plumber at 2am. I would want that caller to hear a clear, calm voice that says "let me check the calendar" and then does it.
 
-Callers will also ask whether they are talking to a robot. Plan an honest answer rather than a joke.
+Short phrases before a slow tool call are enough. Vapi suggests exactly that: tell the caller what the agent is about to do, and for slow tools set a `request-start` message so the line plays automatically.
+
+Some callers may ask whether they are talking to a robot. Plan an honest answer.
 
 **Fix:** allow a few short acknowledgments ("sure," "got it," "let me check"), leave the stutters out, and write the answer to "are you a real person?" ahead of time.
 
 ## How do you test whether it sounds right?
 
-Do not judge by reading the transcript. A transcript hides the pause, the flat digits and the talking over.
+Do not judge by the transcript alone. It shows the words, not how long the pause felt.
 
 I run my agents against a test suite of 38 simulated callers, 114 calls per run, at about $0.25 a run. Its first run caught 5 missed emergency handoffs in 41 plumbing calls on a cheaper model.
 
