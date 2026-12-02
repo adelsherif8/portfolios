@@ -9,15 +9,15 @@ tags: ai receptionist, voice quality, prompt writing
 ---
 An AI receptionist usually sounds robotic because of timing and writing, not the voice itself. The agent waits too long, talks in written sentences, reads numbers as digits, or talks over the caller. Each can be fixed in settings or in the prompt.
 
-Here are the five causes I would check first, in order, with the fix for each. Then a simple way to test the result before real callers hear it.
+Here are the five causes I would check first, with the fix for each. Then a simple way to test the result before real callers hear it.
 
 ## Is the pause before it speaks too long?
 
-People answer each other fast. A study found a [mean gap of about 208 milliseconds](https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608/) between one speaker finishing and the next starting (published 2009). That is a useful yardstick for how short a natural pause is.
+People answer each other fast. A study found a [mean gap of about 208 milliseconds](https://pmc.ncbi.nlm.nih.gov/articles/PMC2705608/) between one speaker finishing and the next starting (published 2009). Natural pauses are short.
 
 The delay has several parts: transcription, the model thinking, speech generation, and any wait you set on purpose.
 
-That last part is easy to get wrong. Retell, a voice agent platform, has a responsiveness setting. Its [turn-taking guide](https://www.retellai.com/learn/how-ai-voice-agents-handle-interruptions-and-natural-turn-taking) works through an example: at responsiveness 0.7 the agent waits 2.0 seconds before each reply, which adds 30 seconds of deliberate silence across a call with 15 agent turns.
+That last part is easy to get wrong. Retell, a voice agent platform, has a responsiveness setting. Its [turn-taking guide](https://www.retellai.com/learn/how-ai-voice-agents-handle-interruptions-and-natural-turn-taking) works through an example: at responsiveness 0.7 the agent waits 2.0 seconds before each reply, which adds 30 seconds of deliberate silence across a call with 15 agent turns (2.0 s x 15).
 
 For comparison, my Blue Ridge demo agent answers in about 1 second. That is the target to aim for.
 
@@ -36,7 +36,7 @@ A plumbing example, before and after:
 
 The second version asks one question per turn, which is also how callers answer.
 
-**Fix:** put a short voice block in the prompt: contractions, one or two sentences, one question per turn. My post on [what to put in the script](/blog/ai-receptionist-script-examples/) shows where that block goes.
+**Fix:** add a short "voice block" to the prompt, a few lines that tell the agent how to speak: contractions, one or two sentences, one question per turn. My post on [what to put in the script](/blog/ai-receptionist-script-examples/) shows where that block goes.
 
 ## Does it read numbers like a computer?
 
@@ -52,7 +52,7 @@ Retell exposes two settings here. Interruption sensitivity controls how quickly 
 
 Per Retell's [turn-taking guide](https://www.retellai.com/learn/how-ai-voice-agents-handle-interruptions-and-natural-turn-taking), higher values make the agent easier to interrupt, and at 0 the caller cannot interrupt at all. For false stops it suggests lowering sensitivity in small steps, such as 0.9 to 0.8, while checking callers can still cut in.
 
-Backchanneling, the short "mm-hm" or "okay" while the caller talks, is off by default in Retell, and the guide says it works best on calls where the caller talks at length.
+Backchanneling means the short "mm-hm" or "okay" an agent says while the caller talks. It is off by default in Retell, and the guide says it works best on calls where the caller talks at length.
 
 Two symptoms, two fixes:
 
@@ -65,7 +65,7 @@ The same guide says repeated attempts to reach a person are "not a tuning proble
 
 ## Is it too polished, or too eager to sound human?
 
-Vapi's guide argues that clean speech sounds artificial, and suggests about 2 to 4 disfluencies per turn.
+Vapi's [prompting guide](https://docs.vapi.ai/prompting-guide) argues that clean speech sounds artificial, and suggests about 2 to 4 disfluencies per turn.
 
 "Too few sounds robotic; too many sounds glitchy," it says. Disfluencies are the small "um" and "let me see" sounds people make.
 
@@ -83,7 +83,7 @@ Do not judge by the transcript alone. It shows the words, not how long the pause
 
 I run my agents against a test suite of 38 simulated callers, 114 calls per run, at about $0.25 a run. Its first run caught 5 missed emergency handoffs in 41 plumbing calls on a cheaper model.
 
-A suite like that checks what an agent does. How a call sounds is something I would judge by listening. See [how I test phone agents](/blog/how-we-test-ai-phone-agents/) for what the suite covers.
+A suite like that checks behaviour, such as handoffs, not pause length. How a call sounds is something I would judge by listening. See [how I test phone agents](/blog/how-we-test-ai-phone-agents/) for what the suite covers.
 
 A listening test that takes 20 minutes:
 
@@ -100,8 +100,6 @@ Sometimes the call is the wrong job. If most of your calls are upset customers, 
 
 Tuning has a limit. Voices and speech models improve, but a phone agent will still sometimes mishear a name or talk at the wrong moment. If a single awkward call would cost you a customer you cannot afford to lose, keep a person on that line.
 
-On cost: Missed-Call Recovery is $0 to set up and $397 a month with 500 minutes, and you do not pay if it catches fewer than 10 missed calls in the first 30 days ([pricing](/pricing/)). If you miss few calls, the voice is not your real problem yet.
-
 ## Checklist before you go live
 
 - Reply wait kept short, lengthened only if callers get cut off.
@@ -112,4 +110,4 @@ On cost: Missed-Call Recovery is $0 to set up and $397 a month with 500 minutes,
 - An honest answer ready for "are you a real person?"
 - The five-call listening test done on a normal phone, with one change per round.
 
-If you would rather have this built and tuned for you, see my [AI voice agent work](/voice-agent-engineer/).
+If you would rather have this built and tuned for you, see my [AI voice agent work](/voice-agent-engineer/) and the [pricing](/pricing/).
