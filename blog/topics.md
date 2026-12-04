@@ -43,7 +43,7 @@ Each post must use its target phrase in the title, the first paragraph and one H
 [skip] needs legal source (2026-11-27) AI voice agents and HIPAA: what a dental office needs to know
 [skip] needs legal source (2026-11-27; outbound calling is TCPA territory) Reviving old leads with an AI calling agent: what's realistic
 [x] 2026-11-30 (92) Why AI receptionists sound robotic (and how to fix it)
-[ ] Voicemail is where leads go to die: the numbers for local businesses
+[x] 2026-12-04 (90) Voicemail is where leads go to die: the numbers for local businesses
 [x] 2026-11-25 How much does GoHighLevel automation cost to set up properly?
 [ ] AI receptionist for law firms: taking messages that lawyers can act on
 [ ] What an AI phone agent can't do (and when you still need a person)
