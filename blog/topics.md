@@ -53,7 +53,7 @@ Each post must use its target phrase in the title, the first paragraph and one H
 [ ] Roofing leads go cold in hours: how to follow up after a storm call surge
 [ ] Salon and spa booking by phone: should an AI answer while you are mid-appointment?
 [ ] Auto repair shops: handling "how much to fix this?" calls without quoting wrong
-[ ] How to write a missed-call text-back message that gets a reply
+[x] 2026-12-07 (91) How to write a missed-call text-back message that gets a reply
 [ ] Should a small business keep a voicemail greeting once it has an AI receptionist?
 [ ] Property management maintenance calls: triage with an AI phone agent
 [ ] What to ask in a 30-minute fit call before buying GoHighLevel automation
