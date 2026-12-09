@@ -48,7 +48,7 @@ Each post must use its target phrase in the title, the first paragraph and one H
 [ ] AI receptionist for law firms: taking messages that lawyers can act on
 [ ] What an AI phone agent can't do (and when you still need a person)
 [x] 2026-12-02 (92) How to choose an AI receptionist provider: 10 questions to ask
-[ ] n8n vs Zapier vs Make for small-business automation in 2026
+[x] 2026-12-09 (91) n8n vs Zapier vs Make for small-business automation in 2026
 [ ] Missed calls at a veterinary clinic: what an AI receptionist can take off the front desk
 [ ] Roofing leads go cold in hours: how to follow up after a storm call surge
 [ ] Salon and spa booking by phone: should an AI answer while you are mid-appointment?
