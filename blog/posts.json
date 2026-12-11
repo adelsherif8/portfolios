@@ -1,5 +1,14 @@
 [
  {
+  "slug": "what-an-ai-phone-agent-cant-do",
+  "title": "What an AI phone agent can't do (and when you still need a person)",
+  "description": "What an AI phone agent can't do: judge a job, confirm a transfer, update its own facts, or calm an angry caller. Limits from vendor docs and my tests.",
+  "date": "2026-12-11",
+  "tags": "ai phone agent, limits, human handoff",
+  "url": "https://adelatya.com/blog/what-an-ai-phone-agent-cant-do/",
+  "source": "blog/posts/2026-12-11-what-an-ai-phone-agent-cant-do.md"
+ },
+ {
   "slug": "n8n-vs-zapier-vs-make-small-business",
   "title": "n8n vs Zapier vs Make for small-business automation in 2026: what you pay for",
   "description": "Zapier counts tasks, Make counts credits, n8n counts runs. See what one 300-lead workflow costs on each, and when none of them is the right tool.",

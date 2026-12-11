@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>What an AI phone agent can&#x27;t do, and when to use a person</title>
+<meta name="description" content="What an AI phone agent can&#x27;t do: judge a job, confirm a transfer, update its own facts, or calm an angry caller. Limits from vendor docs and my tests." />
+<meta name="theme-color" content="#0F0D0B" />
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" />
+<link rel="stylesheet" href="../../assets/site.css" />
+<link rel="canonical" href="https://adelatya.com/blog/what-an-ai-phone-agent-cant-do/" />
+<link rel="alternate" type="application/rss+xml" title="Adel Atya blog" href="https://adelatya.com/blog/feed.xml" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Adel Atya" />
+<meta property="og:title" content="What an AI phone agent can&#x27;t do, and when to use a person" />
+<meta property="og:description" content="What an AI phone agent can&#x27;t do: judge a job, confirm a transfer, update its own facts, or calm an angry caller. Limits from vendor docs and my tests." />
+<meta property="og:url" content="https://adelatya.com/blog/what-an-ai-phone-agent-cant-do/" />
+<meta property="og:image" content="https://adelatya.com/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "What an AI phone agent can't do (and when you still need a person)", "description": "What an AI phone agent can't do: judge a job, confirm a transfer, update its own facts, or calm an angry caller. Limits from vendor docs and my tests.", "datePublished": "2026-12-11", "dateModified": "2026-12-11", "mainEntityOfPage": "https://adelatya.com/blog/what-an-ai-phone-agent-cant-do/", "author": {"@type": "Person", "name": "Adel Atya", "url": "https://adelatya.com"}, "publisher": {"@type": "Organization", "name": "Adel Atya", "url": "https://adelatya.com", "logo": {"@type": "ImageObject", "url": "https://adelatya.com/favicon.svg"}}, "image": "https://adelatya.com/og.png", "keywords": "ai phone agent, limits, human handoff"}</script>
+<style>
+.bhero{padding:150px 0 40px;border-bottom:var(--edge)}
+.bhero h1{font-size:clamp(2.1rem,4.6vw,3.3rem);margin-top:16px;max-width:22ch;text-wrap:balance}
+.bhero .meta{margin-top:16px;color:var(--ink-2);font-size:.92rem}
+.post{max-width:68ch;margin:0 auto;padding:44px 0 20px;font-size:1.08rem;line-height:1.7}
+.post h2{font-size:1.75rem;margin:42px 0 12px;line-height:1.15}
+.post h3{font-size:1.25rem;margin:28px 0 8px}
+.post p,.post ul,.post ol,.post blockquote{margin:0 0 18px}
+.post ul,.post ol{padding-left:1.2em}
+.post li{margin-bottom:6px}
+.post blockquote{border-left:3px solid var(--red);padding:4px 0 4px 16px;color:var(--ink-2);font-style:italic}
+.post code{font-size:.9em;background:rgba(0,0,0,.05);padding:1px 5px;border-radius:5px}
+.post pre{margin:0 0 18px;padding:14px 16px;background:rgba(0,0,0,.05);border-radius:8px;overflow-x:auto;font-size:.88rem;line-height:1.5}
+.post pre code{background:none;padding:0;font-size:inherit}
+.post a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.cta-box{max-width:68ch;margin:10px auto 60px;border:var(--edge);border-radius:var(--r);box-shadow:var(--hard);padding:26px;background:var(--paper)}
+.cta-box h3{font-size:1.3rem;margin-bottom:8px}
+.cta-box .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.plist{display:grid;gap:14px;padding:36px 0 70px;max-width:760px}
+.pitem{display:block;border:var(--edge);border-radius:var(--r);background:var(--paper);box-shadow:var(--hard);padding:22px 24px;color:inherit;text-decoration:none}
+.pitem h2{font-size:1.35rem;margin:6px 0 8px}
+.pitem p{color:var(--ink-2);font-size:.96rem}
+.pitem .d{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/assets/p.js"></script>
+</head>
+<body>
+<div class="top"><div class="wrap top-in">
+  <a class="brand" href="../../"><img src="../../favicon.svg" alt="" width="23" height="23" />Adel Atya</a>
+  <nav class="menu">
+    <a href="../../#agents">Agents</a>
+    <a href="../../pricing/">Pricing</a>
+    <a href="../../white-label-ai-voice-agent/">For agencies</a>
+    <a href="../../blog/">Blog</a>
+  </nav>
+  <a class="go" href="https://voicedesk-h31g.onrender.com/agent/recovery" target="_blank" rel="noopener">Get a private demo</a>
+</div></div>
+<header class="bhero"><div class="wrap"><span class="label">Blog · Ai Phone Agent</span><h1>What an AI phone agent can&#x27;t do (and when you still need a person)</h1><p class="meta">Adel Atya · 11 December 2026</p></div></header><main class="wrap"><article class="post"><p>An AI phone agent can't judge a job it can't see, calm a caller who is angry, or know anything you did not give it. It also can't always tell you whether a transfer to a person actually connected. For those calls you still need a person, and the agent's job is to get them there quickly.</p>
+<p>None of this means the technology is weak. It means the work splits cleanly: the agent takes routine calls, and a person takes the rest. Here is where the line sits, with the limits that vendors document and the ones my own tests found.</p>
+<h2>Can it judge what is wrong from a description?</h2>
+<p>No. A caller says "the water heater is making a noise." A technician asks questions and may still need to see it. Say the quote could be a $90 fix or a full replacement (an example, not a real job). An agent can collect the make, the age, the address and a time that works. It cannot say which.</p>
+<p>So the right agent does not diagnose or quote repairs. It quotes the one fee it was given, such as a dispatch fee, and books a visit. My <a href="/plumbing/">plumbing agent page</a> describes exactly that: the agent quotes the dispatch fee and books the visit.</p>
+<p>If your callers mostly ask "how much to fix this?", read my post on <a href="/blog/ai-receptionist-doesnt-know-the-answer/">what happens when the agent does not know</a> before you buy anything.</p>
+<h2>Can it always hand a call to a person?</h2>
+<p>Not reliably, and this is the limit I would check first. Two things go wrong: the handoff does not happen when it should, or it happens and nobody picks up.</p>
+<p>On the first, my test suite found it. It has 38 simulated callers and runs 114 calls per run, for about $0.25.</p>
+<p>On its first run, a cheaper model missed 5 required emergency handoffs in 41 plumbing calls. That is why handoff rules get tested, not assumed (<a href="/blog/how-we-test-ai-phone-agents/">how I test</a>).</p>
+<p>On the second, the vendors say so in their own docs. Vapi's <a href="https://docs.vapi.ai/call-forwarding" target="_blank" rel="noopener">call forwarding page</a> says that with a default blind transfer (the call is handed off without waiting for anyone to answer) on Twilio, Telnyx or Vonage, "a busy or unanswered call ends." It also says no server message reports a failed phone or SIP transfer, and that a call ending as forwarded "doesn't confirm the destination answered or even received the call."</p>
+<p>The agent says "I'm connecting you to the on-call tech." The line goes quiet. Per those docs, your logs may not show that the handoff failed.</p>
+<p>Retell has its own limits. Its <a href="https://docs.retellai.com/build/single-multi-prompt/transfer-call" target="_blank" rel="noopener">transfer docs</a> say transfer works on phone calls only, not web calls, and that the caller ID shown to your tech depends on provider support. If override is not supported, the transfer fails. Twilio supports it on warm and cold transfers; Telnyx only on cold ones.</p>
+<p>One more limit of my own: my test agents have no live transfer tool yet. A "handoff" in my suite means an escalation outcome, not a ringing phone. If a live transfer matters to you, ask the builder to show it on a real phone with your real on-call number, including the case where nobody answers.</p>
+<h2>Does the person get the context?</h2>
+<p>Often not. Vapi's docs say the transfer destination receives no transcript, variables or assistant context. The tech picks up cold and asks "what's the problem?" again.</p>
+<p>The caller has just explained it once. Asking twice is the part that feels like bad service.</p>
+<p>The fix is outside the call. Have the agent send the summary to the person by text or into your CRM before it transfers, and test that it arrives. In my recovery demo, a single-prompt Retell agent on GPT-4.1, the agent must call a <code>log_outcome</code> function before it hangs up, so every call ends with a saved record. That is a prompt rule, not a guarantee, but a missing record is easy to spot.</p>
+<h2>Does it keep its facts up to date?</h2>
+<p>No. It knows what you wrote down. If your hours, prices or service area change and nobody updates it, it keeps quoting the old ones.</p>
+<p>Retell's <a href="https://docs.retellai.com/build/knowledge-base" target="_blank" rel="noopener">knowledge base docs</a> are blunt about this. Uploaded documents and pasted text can't be refreshed, so a changed file needs a fresh upload. They also say retrieval may be less reliable for tabular or image-heavy content.</p>
+<p>Picture a plumber who raises the dispatch fee from $89 to $109 in January. If the agent still says $89, every caller is quoted a price the business will not honor. That is a new problem the agent created, and a voicemail would not have.</p>
+<p>Someone should own the agent's data and check it when prices change.</p>
+<h2>Can it handle an upset caller?</h2>
+<p>It can stay polite. It can't repair the relationship. Say the caller opens with "your guy was here Tuesday and the leak is back." Politeness does not help. That customer wants a person to say "I'm sorry, I'll fix it."</p>
+<p>Retell's <a href="https://www.retellai.com/learn/how-ai-voice-agents-handle-interruptions-and-natural-turn-taking" target="_blank" rel="noopener">turn-taking guide</a> calls a caller's repeated attempts to reach a person "not a tuning problem" but a "handoff signal." I agree. If a caller says "representative" twice, the agent should stop trying to help and route the call.</p>
+<h2>Can it take emergencies on its own?</h2>
+<p>It should not run them. For danger to people, my post on emergencies argues the agent should say one safety sentence telling the caller to leave and call 911, and nothing more. I cover the full script, in <a href="/blog/ai-phone-agent-emergency-calls/">how an AI phone agent handles emergency calls</a>.</p>
+<h2>When is an AI phone agent the wrong choice?</h2>
+<ul><li><strong>Most of your calls are unusual.</strong> If nearly every caller has a custom question, the agent escalates nearly every call. You have bought an expensive message taker.</li><li><strong>Nobody will answer the handoff.</strong> If your on-call phone often goes unanswered, a transfer only moves the silence from one place to another. Fix the on-call routine first.</li><li><strong>Your data changes weekly and nobody owns it.</strong> The agent will drift out of date.</li><li><strong>Your calls are mostly complaints, sensitive news or long consultations.</strong> A human <a href="/blog/ai-receptionist-vs-answering-service/">answering service may fit better</a>.</li><li><strong>You miss very few calls.</strong> If your phone is answered nearly every time, there is little to recover. Count your missed calls for two weeks before you pay for anything.</li></ul>
+<h2>What does it do well, then?</h2>
+<p>The routine calls. A missed call gets a text in 8 seconds and an AI callback in 52 seconds in my Blue Ridge demo, and the agent answers in about 1 second. It books the job and logs an outcome, and in my test suite, a hard call ends in an escalation outcome.</p>
+<h2>Checklist before you rely on one</h2>
+<ul><li>Write down which calls a person must always take, and put that list in the prompt.</li><li>Ask the builder to demo a live transfer on a real phone, including nobody answering.</li><li>Check that a call summary reaches your team before the transfer, not after.</li><li>Name the person who updates the agent's data when prices change.</li><li>Call the agent ten times with a question it cannot know, and count the guesses.</li><li>Read the first week of call logs. See <a href="/blog/measure-ai-receptionist-working/">what to check</a>.</li></ul>
+<p>If the numbers look right for your business, my <a href="/pricing/">pricing</a> shows what it costs: $0 setup and $397 a month with 500 minutes, then 15¢ a minute, and you don't pay if it catches fewer than 10 missed calls in the first 30 days.</p></article><aside class="post" style="padding:0 0 30px"><h2 style="margin-top:0">Related posts</h2><ul><li><a href="../../blog/ai-phone-agent-hvac-heat-wave-cold-snap/">AI phone agents for HVAC: handling the first heat wave or cold snap</a></li><li><a href="../../blog/ai-phone-agent-emergency-calls/">How an AI phone agent handles emergency calls safely</a></li><li><a href="../../blog/missed-call-text-back-message-that-gets-a-reply/">How to write a missed-call text-back message that gets a reply</a></li></ul></aside><aside class="cta-box"><h3>Hear an AI phone agent handle a real call</h3><p>Every agent we build answers on the first ring, books the job and texts back the calls it misses. Try one now, or see what it costs.</p><div class="acts"><a class="btn btn-solid" href="https://voicedesk-h31g.onrender.com/agent/recovery" target="_blank" rel="noopener">Get a private demo</a><a class="btn btn-line" href="../../plumbing/">AI phone agent for plumbing and HVAC</a></div><h3 style="margin-top:22px;font-size:1.05rem">More from the blog</h3><ul style="margin-top:8px;padding-left:1.1em"><li><a href="../../blog/n8n-vs-zapier-vs-make-small-business/">n8n vs Zapier vs Make for small-business automation in 2026: what you pay for</a></li><li><a href="../../blog/voicemail-where-leads-die/">Voicemail is where leads go to die: the numbers for local businesses</a></li><li><a href="../../blog/choose-ai-receptionist-provider-questions/">How to choose an AI receptionist provider: 10 questions to ask</a></li></ul></aside></main>
+<footer>
+  <div class="wrap">
+    <div class="f-more">
+      <span class="label">More</span>
+      <a href="../../">Home</a>
+      <a href="../../pricing/">Pricing</a>
+      <a href="../../plumbing/">Plumbing &amp; HVAC</a>
+      <a href="../../dental/">Dental</a>
+      <a href="../../restaurants/">Restaurants</a>
+      <a href="../../real-estate/">Real estate</a>
+      <a href="../../self-storage/">Self storage</a>
+      <a href="../../white-label-ai-voice-agent/">For agencies</a>
+      <a href="../../blog/">Blog</a>
+    </div>
+    <div class="f-end">
+      <span>&copy; 2026 Adel Atya · Cairo, Egypt</span>
+      <span class="r"><a href="https://www.linkedin.com/in/adel-atya-551467309" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/aa.voiceagents/" target="_blank" rel="noopener">Instagram</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
