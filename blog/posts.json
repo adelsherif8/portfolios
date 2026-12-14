@@ -1,5 +1,14 @@
 [
  {
+  "slug": "ai-receptionist-veterinary-clinic-missed-calls",
+  "title": "Missed calls at a veterinary clinic: what an AI receptionist can take off the front desk",
+  "description": "An AI receptionist can book visits, take refill requests and log messages at a vet clinic. Sick or poisoned pets go to a person. Where the line sits.",
+  "date": "2026-12-14",
+  "tags": "ai receptionist, veterinary, missed calls",
+  "url": "https://adelatya.com/blog/ai-receptionist-veterinary-clinic-missed-calls/",
+  "source": "blog/posts/2026-12-14-ai-receptionist-veterinary-clinic-missed-calls.md"
+ },
+ {
   "slug": "what-an-ai-phone-agent-cant-do",
   "title": "What an AI phone agent can't do (and when you still need a person)",
   "description": "What an AI phone agent can't do: judge a job, confirm a transfer, update its own facts, or calm an angry caller. Limits from vendor docs and my tests.",
