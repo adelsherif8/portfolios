@@ -50,7 +50,7 @@ Each post must use its target phrase in the title, the first paragraph and one H
 [x] 2026-12-02 (92) How to choose an AI receptionist provider: 10 questions to ask
 [x] 2026-12-09 (91) n8n vs Zapier vs Make for small-business automation in 2026
 [x] 2026-12-14 (90) Missed calls at a veterinary clinic: what an AI receptionist can take off the front desk
-[ ] Roofing leads go cold in hours: how to follow up after a storm call surge
+[x] 2026-12-16 (91) Roofing leads go cold in hours: how to follow up after a storm call surge
 [ ] Salon and spa booking by phone: should an AI answer while you are mid-appointment?
 [ ] Auto repair shops: handling "how much to fix this?" calls without quoting wrong
 [x] 2026-12-07 (91) How to write a missed-call text-back message that gets a reply
@@ -59,3 +59,13 @@ Each post must use its target phrase in the title, the first paragraph and one H
 [ ] What to ask in a 30-minute fit call before buying GoHighLevel automation
 [ ] Chiropractor and physio clinics: cutting no-shows with reminders that work
 [ ] How to read an AI receptionist call log: what to check in the first week
+[ ] Pest control companies: answering "do you treat this?" calls in peak season
+[ ] Electricians: how to triage "half my house lost power" calls without a person on the line
+[ ] Landscaping and lawn care: booking spring estimates by phone when the crew is in the field
+[ ] Garage door repair: what to ask on the first call so the right truck rolls
+[ ] Cleaning companies: turning a missed call into a booked first clean
+[ ] Medical spa front desk: consultation bookings that arrive after hours
+[ ] Law-adjacent trades: how a tow or locksmith business should handle urgent calls at night
+[ ] Auto detailing and car wash memberships: phone questions an AI can answer
+[ ] How to read a call log to find which missed calls were worth the most
+[ ] Should an agency white-label voice agents or resell them under its own name?
