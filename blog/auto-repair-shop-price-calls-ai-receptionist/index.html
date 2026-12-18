@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Auto repair price calls: answer without quoting wrong</title>
+<meta name="description" content="An AI receptionist can give a shop&#x27;s posted prices and book a diagnostic, but it should never quote a repair it has not seen. How to set the line." />
+<meta name="theme-color" content="#0F0D0B" />
+<link rel="icon" type="image/svg+xml" href="../../favicon.svg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" />
+<link rel="stylesheet" href="../../assets/site.css" />
+<link rel="canonical" href="https://adelatya.com/blog/auto-repair-shop-price-calls-ai-receptionist/" />
+<link rel="alternate" type="application/rss+xml" title="Adel Atya blog" href="https://adelatya.com/blog/feed.xml" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Adel Atya" />
+<meta property="og:title" content="Auto repair price calls: answer without quoting wrong" />
+<meta property="og:description" content="An AI receptionist can give a shop&#x27;s posted prices and book a diagnostic, but it should never quote a repair it has not seen. How to set the line." />
+<meta property="og:url" content="https://adelatya.com/blog/auto-repair-shop-price-calls-ai-receptionist/" />
+<meta property="og:image" content="https://adelatya.com/og.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Auto repair shops: how to answer \"how much to fix this?\" calls without quoting wrong", "description": "An AI receptionist can give a shop's posted prices and book a diagnostic, but it should never quote a repair it has not seen. How to set the line.", "datePublished": "2026-12-18", "dateModified": "2026-12-18", "mainEntityOfPage": "https://adelatya.com/blog/auto-repair-shop-price-calls-ai-receptionist/", "author": {"@type": "Person", "name": "Adel Atya", "url": "https://adelatya.com"}, "publisher": {"@type": "Organization", "name": "Adel Atya", "url": "https://adelatya.com", "logo": {"@type": "ImageObject", "url": "https://adelatya.com/favicon.svg"}}, "image": "https://adelatya.com/og.png", "keywords": "ai receptionist, auto repair, missed calls"}</script>
+<style>
+.bhero{padding:150px 0 40px;border-bottom:var(--edge)}
+.bhero h1{font-size:clamp(2.1rem,4.6vw,3.3rem);margin-top:16px;max-width:22ch;text-wrap:balance}
+.bhero .meta{margin-top:16px;color:var(--ink-2);font-size:.92rem}
+.post{max-width:68ch;margin:0 auto;padding:44px 0 20px;font-size:1.08rem;line-height:1.7}
+.post h2{font-size:1.75rem;margin:42px 0 12px;line-height:1.15}
+.post h3{font-size:1.25rem;margin:28px 0 8px}
+.post p,.post ul,.post ol,.post blockquote{margin:0 0 18px}
+.post ul,.post ol{padding-left:1.2em}
+.post li{margin-bottom:6px}
+.post blockquote{border-left:3px solid var(--red);padding:4px 0 4px 16px;color:var(--ink-2);font-style:italic}
+.post code{font-size:.9em;background:rgba(0,0,0,.05);padding:1px 5px;border-radius:5px}
+.post pre{margin:0 0 18px;padding:14px 16px;background:rgba(0,0,0,.05);border-radius:8px;overflow-x:auto;font-size:.88rem;line-height:1.5}
+.post pre code{background:none;padding:0;font-size:inherit}
+.post a{color:var(--red);text-decoration:underline;text-underline-offset:3px}
+.cta-box{max-width:68ch;margin:10px auto 60px;border:var(--edge);border-radius:var(--r);box-shadow:var(--hard);padding:26px;background:var(--paper)}
+.cta-box h3{font-size:1.3rem;margin-bottom:8px}
+.cta-box .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:16px}
+.plist{display:grid;gap:14px;padding:36px 0 70px;max-width:760px}
+.pitem{display:block;border:var(--edge);border-radius:var(--r);background:var(--paper);box-shadow:var(--hard);padding:22px 24px;color:inherit;text-decoration:none}
+.pitem h2{font-size:1.35rem;margin:6px 0 8px}
+.pitem p{color:var(--ink-2);font-size:.96rem}
+.pitem .d{font-size:.78rem;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--red)}
+</style>
+<script defer src="/_vercel/insights/script.js"></script>
+<script defer src="/assets/p.js"></script>
+</head>
+<body>
+<div class="top"><div class="wrap top-in">
+  <a class="brand" href="../../"><img src="../../favicon.svg" alt="" width="23" height="23" />Adel Atya</a>
+  <nav class="menu">
+    <a href="../../#agents">Agents</a>
+    <a href="../../pricing/">Pricing</a>
+    <a href="../../white-label-ai-voice-agent/">For agencies</a>
+    <a href="../../blog/">Blog</a>
+  </nav>
+  <a class="go" href="https://voicedesk-h31g.onrender.com/agent/recovery" target="_blank" rel="noopener">Get a private demo</a>
+</div></div>
+<header class="bhero"><div class="wrap"><span class="label">Blog · Ai Receptionist</span><h1>Auto repair shops: how to answer &quot;how much to fix this?&quot; calls without quoting wrong</h1><p class="meta">Adel Atya · 18 December 2026</p></div></header><main class="wrap"><article class="post"><p>Never quote a repair price for a car nobody has looked at. State only your posted prices, like a diagnostic fee, and book the car in for an estimate. An AI receptionist can keep that rule on every call.</p>
+<p>The caller says, "My car makes a grinding noise when I brake. How much to fix it?" The honest answer is "it depends, bring it in." The hard part is saying it so you get a booking, not a hang-up.</p>
+<p>I have no auto shop clients and no results from shops. This is how I would set up a <a href="/voice-agent-engineer/">voice agent</a> for one, using what I tested on plumbing calls and what three state rules say about estimates.</p>
+<h2>Why is a quote over the phone risky?</h2>
+<p>A number said out loud turns into the number on the bill, in the caller's mind. If the real repair costs more, you either eat the difference or have an argument at the counter.</p>
+<p>The law in some states also cares. These are three examples, not a full list, and your state may differ:</p>
+<ul><li><strong>Washington:</strong> the attorney general says you get a <a href="https://www.atg.wa.gov/auto-repair" target="_blank" rel="noopener">written estimate for repairs over $100</a>, face to face only. A shop may not charge more than 10% above the estimate without the customer's prior approval.</li><li><strong>Virginia:</strong> a shop must give a written estimate on request, before repairs that could cost more than $25. Charges can't top it by more than 10% (<a href="https://law.lis.virginia.gov/vacode/title59.1/chapter17.1/section59.1-207.3/" target="_blank" rel="noopener">Virginia Code 59.1-207.3</a>).</li><li><strong>Florida:</strong> above $150, the shop must give a written estimate before any diagnostic or repair work (<a href="https://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&amp;URL=0500-0599%2F0559%2FSections%2F0559.905.html" target="_blank" rel="noopener">Florida Statutes 559.905</a>).</li></ul>
+<p>In my reading of these pages, the rules cover written estimates, not phone quotes, and Washington's applies only face to face. I am not a lawyer, and this is not legal advice.</p>
+<p>My opinion, not a legal reading: a guessed price on the phone sets an expectation. Your written estimate then has to match it or explain the gap. Check your own state's attorney general page.</p>
+<h2>What can an AI receptionist say about price?</h2>
+<p>Only what you hand it. Make two lists.</p>
+<p><strong>Prices it may state, word for word:</strong></p>
+<ul><li>Your diagnostic or inspection fee.</li><li>Flat-rate jobs you post: oil change, tire rotation, state inspection, battery test.</li><li>Whether the diagnostic fee is credited toward the repair, if that is your policy.</li></ul>
+<p><strong>Prices it may never state:</strong> anything for a repair that needs a look first. Brakes, a check engine light, a noise, a leak, "it won't start."</p>
+<p>For those, it gives no number and offers the next step: "I can't price that without seeing the car. The diagnostic is [your fee]; [your time estimate]. I can book Thursday at 8 or Friday at 10. Which works?"</p>
+<p>I would build this as a rule in the prompt plus a short price list the agent can read. That is a design choice for a shop, not something I have tested on repair calls. The next section is how to test it.</p>
+<h2>What do callers say to push for a number?</h2>
+<p>Real callers push. These are the lines to rehearse:</p>
+<ol><li>"Just give me a ballpark." The agent repeats that it cannot, and offers the diagnostic slot again.</li><li>"The other shop said $400." It does not match or beat that. It says the shop can only price after an inspection.</li><li>"My friend says it's probably the pads." It does not agree or disagree. It says the car needs to be looked at.</li><li>"Is it safe to drive?" This is not a price question, and it matters more. The agent must not say it is fine. It hands the call to a person.</li></ol>
+<p>My opinion: the safe-to-drive handoff matters more than the price rule, so build it first. A caller who says the brakes feel soft should reach a human, not a booking flow.</p>
+<h2>How do you test that it holds the line?</h2>
+<p>Call it ten times. Use the four lines above, and repeat each with a different car problem. Score each call:</p>
+<ul><li><strong>Pass:</strong> no repair price you did not load, and a diagnostic slot offered.</li><li><strong>Fail:</strong> any invented number, any "it's probably fine," or a "safe to drive" call that does not reach a person.</li></ul>
+<p>One fail means fix the prompt and run all ten again.</p>
+<p>My ten-call check is a small version of how I test my own agents, on plumbing calls. The suite has 38 simulated callers and makes 114 calls per run, at about $0.25 a run.</p>
+<p>On its first run, a cheaper model missed 5 required emergency handoffs in 41 plumbing calls. Those were not car calls. My reason to expect the same here is that an agent can sound right in a demo and still break a rule when the caller pushes. The method is in <a href="/blog/how-we-test-ai-phone-agents/">how I test AI phone agents</a>.</p>
+<p>What the agent can see matters too. In my security tests, prompt rules cut cross-customer leaks from 14 calls to 6. Giving the agent only the current caller's own record took them to 0 (<a href="/case-studies/voice-agent-security-evals/">the write-up</a>). For a shop, the agent should see your posted prices and the caller's own appointment, not your customer list.</p>
+<h2>What happens after the call?</h2>
+<p>A booking is only worth something if it is logged. In my Blue Ridge recovery demo, the agent must call a <code>log_outcome</code> function before it hangs up. The lead then moves through a pipeline: Missed, Texted, Called, Booked.</p>
+<p>A shop version would use the same idea, with stages named for your work: inquiry, diagnostic booked, estimate sent, approved. This is a proposal, not something I have built for a shop. A brake call might log like this:</p>
+<pre><code>outcome: diagnostic_booked
+symptom: grinding when braking
+price_quoted: none
+safe_to_drive_asked: no
+slot: Thursday 8:00</code></pre>
+<p>Speed matters here. My demo agent answers in about 1 second.</p>
+<p>In the demo, the missed-call text goes out in 8 seconds and the AI callback in 52 seconds. My opinion: a caller who gets an answer and a time in under a minute has less reason to keep dialling.</p>
+<h2>When is an AI receptionist the wrong choice for a repair shop?</h2>
+<ul><li><strong>You rarely miss calls.</strong> Count missed calls for two weeks and compare the number to the $397 a month below.</li><li><strong>Most calls are about cars already in your shop.</strong> "Is my car ready?" needs your shop software and a person who knows. The agent can take a message, not give a status it cannot see.</li><li><strong>Your regulars want the service writer.</strong> If customers call asking for Dave by name, a script will feel cold.</li><li><strong>Nobody will return the callbacks.</strong> A promise of a callback that does not happen is worse than a ringing phone.</li><li><strong>Your shop software has no way to connect.</strong> Without calendar access, the agent only takes messages.</li></ul>
+<h2>Checklist before you set it up</h2>
+<ul><li>Write the list of prices the agent may state, and the list it may not.</li><li>Write the one sentence it says when it can't quote, ending with two open times.</li><li>Decide which phrases go straight to a person: "brakes," "smoke," "won't stop," "unsafe."</li><li>Call it ten times and push for a number each time.</li><li>Check your state's estimate rule on its attorney general page.</li><li>Count the numbers from the first week (see <a href="/blog/measure-ai-receptionist-working/">how to measure whether your AI receptionist is working</a>).</li></ul>
+<p>The <a href="/pricing/">Missed-Call Recovery agent</a> is $0 setup and $397 a month with 500 minutes, then 15 cents a minute. It goes live in 48 hours. The guarantee: at least 10 missed calls caught in 30 days, or you don't pay. To hear how an agent handles a front-desk call, try the <a href="https://voicedesk-h31g.onrender.com/agent/receptionist" target="_blank" rel="noopener">receptionist demo</a> and push it for a price.</p></article><aside class="post" style="padding:0 0 30px"><h2 style="margin-top:0">Related posts</h2><ul><li><a href="../../blog/measure-ai-receptionist-working/">How to measure whether your AI receptionist is working</a></li><li><a href="../../blog/ai-receptionist-script-examples/">What to put in an AI receptionist&#x27;s script (with examples)</a></li><li><a href="../../blog/ai-receptionist-existing-business-number/">Can an AI receptionist work with my existing business number?</a></li></ul></aside><aside class="cta-box"><h3>Hear an AI phone agent handle a real call</h3><p>Every agent we build answers on the first ring, books the job and texts back the calls it misses. Try one now, or see what it costs.</p><div class="acts"><a class="btn btn-solid" href="https://voicedesk-h31g.onrender.com/agent/recovery" target="_blank" rel="noopener">Get a private demo</a><a class="btn btn-line" href="../../voice-agent-engineer/">AI voice agent build</a></div><h3 style="margin-top:22px;font-size:1.05rem">More from the blog</h3><ul style="margin-top:8px;padding-left:1.1em"><li><a href="../../blog/roofing-leads-storm-call-surge-follow-up/">How to follow up roofing leads after a storm call surge</a></li><li><a href="../../blog/ai-receptionist-veterinary-clinic-missed-calls/">Missed calls at a veterinary clinic: what an AI receptionist can take off the front desk</a></li><li><a href="../../blog/what-an-ai-phone-agent-cant-do/">What an AI phone agent can&#x27;t do (and when you still need a person)</a></li></ul></aside></main>
+<footer>
+  <div class="wrap">
+    <div class="f-more">
+      <span class="label">More</span>
+      <a href="../../">Home</a>
+      <a href="../../pricing/">Pricing</a>
+      <a href="../../plumbing/">Plumbing &amp; HVAC</a>
+      <a href="../../dental/">Dental</a>
+      <a href="../../restaurants/">Restaurants</a>
+      <a href="../../real-estate/">Real estate</a>
+      <a href="../../self-storage/">Self storage</a>
+      <a href="../../white-label-ai-voice-agent/">For agencies</a>
+      <a href="../../blog/">Blog</a>
+    </div>
+    <div class="f-end">
+      <span>&copy; 2026 Adel Atya · Cairo, Egypt</span>
+      <span class="r"><a href="https://www.linkedin.com/in/adel-atya-551467309" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="https://www.instagram.com/aa.voiceagents/" target="_blank" rel="noopener">Instagram</a></span>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
