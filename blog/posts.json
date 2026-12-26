@@ -9,6 +9,15 @@
   "source": "blog/posts/2026-12-26-salon-spa-ai-receptionist-mid-appointment-calls.md"
  },
  {
+  "slug": "voicemail-greeting-after-ai-receptionist",
+  "title": "Should a small business keep a voicemail greeting once it has an AI receptionist?",
+  "description": "Keep one, but make it a short backup. Your carrier's voicemail can answer before the AI does, so ring timing matters more than the greeting wording.",
+  "date": "2026-12-26",
+  "tags": "voicemail, ai receptionist, call forwarding",
+  "url": "https://adelatya.com/blog/voicemail-greeting-after-ai-receptionist/",
+  "source": "blog/posts/2026-12-26-voicemail-greeting-after-ai-receptionist.md"
+ },
+ {
   "slug": "auto-repair-shop-price-calls-ai-receptionist",
   "title": "Auto repair shops: how to answer \"how much to fix this?\" calls without quoting wrong",
   "description": "An AI receptionist can give a shop's posted prices and book a diagnostic, but it should never quote a repair it has not seen. How to set the line.",
