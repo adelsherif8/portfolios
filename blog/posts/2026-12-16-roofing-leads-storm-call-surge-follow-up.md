@@ -55,7 +55,7 @@ My test suite runs 38 simulated callers and 114 calls per run, for about $0.25 a
 
 ## What will it cost, and what does a surge add?
 
-My Missed-Call Recovery agent was priced at $0 setup and $397 a month, with 500 minutes included, then 15 cents a minute. That $397 was a founding price that ended on 15 December 2026, so confirm current terms on the [pricing page](/pricing/). The 500-minute allowance and 15 cent rate are what matter for a surge.
+My Missed-Call Recovery agent is $0 setup and $397 a month, with 500 minutes included, then 15 cents a minute. Current terms are on the [pricing page](/pricing/). The 500-minute allowance and 15 cent rate are what matter for a surge.
 
 A surge can use more minutes than a normal month.
 
